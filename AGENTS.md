@@ -28,3 +28,13 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio conventions
+- Keep the existing TanStack Start file router and one leaf route per page; this preserves Lovable hosting compatibility instead of introducing a second router.
+- All user-facing strings, including accessibility and metadata, belong in src/i18n/en.ts, ru.ts, and kk.ts; components consume the language context to keep translations consistent.
+- Keep the application frontend-only; contact validation creates a mailto draft and never stores form data or sends requests.
+- Uploaded photos use optimized JPEGs through CDN asset pointers in src/assets/images; this preserves supplied filenames without checking binaries into the repository.
+- Use src/styles.css semantic tokens and shared design controls; reduced-motion and keyboard accessibility are acceptance criteria.
+- Never add secrets, private personal data, fabricated achievements, or unsupplied photographs.
+- Run bunx vitest run --maxWorkers=2 for tests. Commands: bun run dev, bun run build, bun run test.
+- Acceptance: five pages, persistent language choice without changing page, all five supplied project links, working technology filters, keyboard gallery, validated mailto form, and no horizontal overflow at 360px.

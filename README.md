@@ -1,29 +1,23 @@
-# Welcome to your Lovable project
+# Kunesbay Kazyna — personal portfolio
 
-This project was built with [Lovable](https://lovable.dev).
+Frontend-only portfolio in English, Kazakh and Russian: Home, Education, Projects, About, and Plans & Contact. No authentication, database, API keys, analytics, or form storage. The contact form opens the visitor's email application and does not send mail itself. Only the language preference is saved in localStorage.
 
-## Build with Lovable
+## Commands
+`bun install` (or `npm install`), `bun run dev`, `bun run build` (or `npm run build`), `bun run test`.
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## Structure
+- `src/routes`: five TanStack file-based pages and shared root.
+- `src/components/portfolio`: layout, animated views, project filters, keyboard-accessible gallery, contact form.
+- `src/i18n/{en,kk,ru}.ts`: all visible copy, alt text, labels and metadata.
+- `src/assets/images`: CDN pointers to compressed supplied JPEG photos, preserving original image stems.
+- `src/styles.css`: near-black / hot-pink semantic design system and reduced-motion rules.
+- `src/test`: routing and contact-rule tests.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Hosting and scope
+The Lovable workspace requires TanStack Start rather than HashRouter. Page URLs are `/education`, `/projects`, `/about`, and `/contact`. The standard build targets Lovable hosting; an arbitrary static-hosting `dist` export is not configured. Deep links work on Lovable without rewrite files. Six photos were received; IMG_3629.jpg can be added when supplied. Uploaded photo contents take precedence over the approximate descriptions in the brief.
 
-## Development
+## Dependency licenses
+React, React DOM, TanStack Router/Start/Query, Tailwind CSS, Framer Motion, Radix UI, Lucide React, Vite, Vitest, clsx, class-variance-authority and tailwind-merge use MIT licenses. TypeScript uses Apache-2.0. The scaffold retains its existing UI packages; this portfolio adds only Framer Motion. Manrope is licensed under the SIL Open Font License. Photographs remain the owner's supplied material, not a licensed stock library.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Accessibility and privacy
+Semantic landmarks, one heading per page, skip link, visible focus rings, translated labels, keyboard lightbox controls, focus trap and reduced-motion support. No phone, address, ID, birthdate, grades or documents are published.
