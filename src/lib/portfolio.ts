@@ -1,14 +1,4 @@
-import portrait from '@/assets/images/IMG_5366.jpg.asset.json';
-import sunset from '@/assets/images/IMG_0286.jpg.asset.json';
-import graduation from '@/assets/images/IMG_8726.jpg.asset.json';
-import hiking from '@/assets/images/IMG_9065.jpg.asset.json';
-import mountains from '@/assets/images/IMG_5383.jpg.asset.json';
-import china from '@/assets/images/IMG_1752.jpg.asset.json';
-import heroPortrait from '@/assets/images/IMG_8714.jpg.asset.json';
-import judo from '@/assets/images/26784_2.JPEG.asset.json';
-import abai from '@/assets/images/38548_2.JPEG.asset.json';
-import kbtu from '@/assets/images/3fe20eac-204a-4bd9-b9ee-76cb9c60a7bd_2.JPG.asset.json';
-export const photos = {portrait:portrait.url,sunset:sunset.url,graduation:graduation.url,hiking:hiking.url,mountains:mountains.url,china:china.url,heroPortrait:heroPortrait.url,judo:judo.url,abai:abai.url,kbtu:kbtu.url};
+export const photos = {portrait:'/images/portrait.jpg',sunset:'/images/sunset.jpg',graduation:'/images/graduation.jpg',hiking:'/images/hiking.jpg',mountains:'/images/mountains.jpg',china:'/images/china.jpg',heroPortrait:'/images/hero-portrait.jpg',judo:'/images/judo.jpg',abai:'/images/abai.jpg',kbtu:'/images/kbtu.jpg'};
 export const projects = [
  {tags:['Java'],url:'https://github.com/kunesbaykazyna/universitySystem-project',kind:'code'},
  {tags:['React','CSS','HTML'],url:'https://unihub-almaty.lovable.app/',kind:'demo'},
