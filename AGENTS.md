@@ -38,3 +38,6 @@ use the editor.
 - Never add secrets, private personal data, fabricated achievements, or unsupplied photographs.
 - Run bunx vitest run --maxWorkers=2 for tests. Commands: bun run dev, bun run build, bun run test.
 - Acceptance: five pages, persistent language choice without changing page, all five supplied project links, working technology filters, keyboard gallery, validated mailto form, and no horizontal overflow at 360px.
+
+- About uses shared alternating story rows and SVG illustrations; the journey is a separate module rendered only on Contact to prevent plans appearing on About.
+- Music is an artist selector linking to Spotify searches, never an audio simulator; the optional public playlist iframe is configured in src/config.ts and omitted when empty.
