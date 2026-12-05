@@ -1,0 +1,36 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+skinparam backgroundColor #FFFFFF
+skinparam actorStyle awesome
+
+actor "Visitor (Recruiter / Teacher / Peer)" as Visitor
+actor "Email Client (OS Mail App)" as MailClient
+actor "External Platforms (GitHub / Spotify / UniHub)" as External
+
+rectangle "Kunesbay Kazyna Personal Portfolio (Frontend SPA)" {
+  usecase "Switch Language (KZ / RU / EN)" as UC1
+  usecase "Explore Home & Career Tagline" as UC2
+  usecase "View Education Timeline & Achievements" as UC3
+  usecase "Browse & Filter Projects by Tech Stack" as UC4
+  usecase "View Hiking Photo Collage & Lightbox" as UC5
+  usecase "Select Favorite Artists & Open Spotify Search" as UC6
+  usecase "Inspect Future Plans & Journey Path" as UC7
+  usecase "Validate & Draft Contact Message (mailto:)" as UC8
+  usecase "Review Privacy Statement" as UC9
+}
+
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+Visitor --> UC5
+Visitor --> UC6
+Visitor --> UC7
+Visitor --> UC8
+Visitor --> UC9
+
+UC4 --> External : Opens repo / live demo
+UC6 --> External : Opens Spotify artist search
+UC8 --> MailClient : Launches pre-filled email draft
+@enduml
