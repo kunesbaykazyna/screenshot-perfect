@@ -1,0 +1,26 @@
+flowchart TB
+    subgraph Browser["Client Browser (React + TypeScript + Vite)"]
+        Router["TanStack Start File Router\n(/, /education, /projects, /about, /contact)"]
+        Layout["PortfolioLayout\n(Sticky Header, Lang Switcher, Mobile Drawer, Footer)"]
+        I18n["I18n Context Provider\n(src/i18n/kk.ts, ru.ts, en.ts)"]
+        Storage[("localStorage\n(Selected Language Key)")]
+        
+        subgraph Pages["Route Views"]
+            Home["Home Route\n(Hero, Parallax, Marquee, Featured Projects)"]
+            Edu["Education Route\n(Scroll Timeline, SVG Medal, KBTU)"]
+            Proj["Projects Route\n(3D Tilt Cards, Tech Filter Chips)"]
+            About["About Route\n(Hiking Lightbox, China, Books SVG, Music Selector)"]
+            Contact["Plans & Contact Route\n(SVG Journey Path, Validated Mailto Form, Privacy)"]
+        end
+        
+        Assets["Optimized Asset Pointers\n(src/assets/images/*)"]
+    end
+
+    Router --> Layout
+    Layout --> I18n
+    I18n <--> Storage
+    Layout --> Pages
+    Pages --> Assets
+    Contact -.->|"mailto:kunesbaikazyna@gmail.com"| MailApp["User Default Mail Client"]
+    Proj -.->|"target=_blank"| GitHub["GitHub & Live Demos"]
+    About -.->|"target=_blank"| Spotify["Spotify Web Search"]
